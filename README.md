@@ -1,3 +1,3 @@
 # Nexora
-Download the PowerPoint presentation:
-./Nexora.pptx
+## Download the PowerPoint Presentation
+(./Nexora.pptx)
