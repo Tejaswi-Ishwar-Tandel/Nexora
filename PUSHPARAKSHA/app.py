@@ -28,201 +28,153 @@ st.set_page_config(
 # =========================================================
 
 TRANSLATIONS = {
-
     "English": {
         "tagline": "Every Rose Deserves a Healthy Tomorrow.",
         "banner": "SMART AGRICULTURE • ARTIFICIAL INTELLIGENCE",
         "subtitle": "AI-POWERED ROSE DISEASE DETECTION & HEALTH MONITORING",
         "explore": "EXPLORE PUSHPARAKSHA",
-
         "analysis_page": "🌸 Flower Analysis",
         "history_page": "📋 Analysis History",
-
         "analysis_title": "🌿 Flower Health Analysis",
         "analysis_description": "Discover the health of your rose with intelligent AI-based flower analysis.",
-
         "voice_language": "🔊 Voice Explanation Language",
         "choose_voice": "Choose your preferred voice language",
-
         "image_source": "Choose your image source",
         "upload_option": "Upload Image",
         "camera_option": "Use Camera",
-
         "upload_title": "📁 Upload Rose Photograph",
         "upload_help": "Select a clear photograph of your rose.",
         "upload_label": "Select your flower image",
-
         "camera_title": "📷 Capture Rose Photograph",
         "camera_help": "Position your rose clearly inside the camera.",
         "camera_label": "Capture your rose",
-
         "selected_photo": "Selected Photograph",
         "ready": "Ready for Analysis",
         "ready_description": "Your rose photograph is ready for intelligent health assessment.",
-
         "analysis_info": "Our AI system will examine flower health, estimate affected regions and identify possible diseases or pests.",
-
         "analyse_button": "🔍 Analyse Flower",
         "analysing": "🌿 Analysing your rose. Please wait...",
         "upload_first": "🌹 Upload or capture a rose photograph to get started.",
         "complete": "Your flower analysis is complete!",
-
         "health_results": "🌸 AI Health Results",
         "defect_detected": "🌿 Flower Condition: Defect Detected",
         "healthy": "🌸 Flower Condition: Healthy",
         "uncertain": "Flower Condition: Uncertain",
-
         "health_confidence": "Health Confidence",
         "defect_percentage": "Estimated Defect Percentage",
         "unavailable": "Unavailable",
-
         "disease_title": "🔬 Disease / Pest Analysis",
         "prediction": "Possible Prediction",
         "disease_confidence": "Disease Model Confidence",
         "uncertain_disease": "The disease or pest prediction is uncertain. Please inspect the flower before deciding on treatment.",
         "model_result": "Model result: ",
-
         "image_info": "🖼️ Image Information",
         "image_height": "Image Height",
         "image_width": "Image Width",
         "channels": "Colour Channels",
-
         "processing_title": "🌿 Flower Image Processing",
         "segmentation": "Segmentation method: ",
         "processing_success": "Image processing completed successfully.",
-
         "original_flower": "Original Flower",
         "uploaded_rose": "Uploaded rose",
         "flower_mask": "Flower Segmentation Mask",
         "selected_region": "Selected flower region",
         "affected_mask": "Affected Area Mask",
         "brown_regions": "Detected brown regions",
-
         "processing_failed": "No valid region was detected for defect calculation.",
-
         "defect_explanation": "Defect percentage is an experimental colour-based estimate of brown pixels within the selected region. It is not a validated disease-severity measurement.",
-
         "voice_title": "🔊 Flower Health Voice Assistant",
         "explanation": "📝 Explanation",
         "listen": "🎧 Listen to the Explanation",
         "voice_unavailable": "Voice explanation is currently unavailable.",
-
         "history_title": "📋 Analysis History",
         "history_description": "Your previously analysed rose photographs and their AI health reports.",
         "total_images": "Total Images Analysed",
         "history_empty": "🌸 No analysis records yet. Analyse your first rose to see it here.",
-
         "defect": "Defect Detected",
         "healthy_flower": "Healthy Flower",
         "uncertain_result": "Uncertain Result",
-
         "clear_history": "🗑️ Clear Analysis History",
         "history_cleared": "Analysis history cleared successfully.",
-
         "footer_title": "Intelligent Rose Health Monitoring System",
         "footer_subtitle": "Smart Agriculture • Artificial Intelligence • Image Processing",
         "footer_tagline": "Growing healthier roses through intelligent technology.",
-
         "percentage_caption": "Percentage of brown-coloured pixels within the selected region.",
         "dimension_caption": "Image dimensions",
         "error": "Analysis failed."
     },
-
 
     "ಕನ್ನಡ": {
         "tagline": "ಪ್ರತಿಯೊಂದು ಗುಲಾಬಿಗೂ ಆರೋಗ್ಯಕರ ನಾಳೆಯ ಹಕ್ಕಿದೆ.",
         "banner": "ಸ್ಮಾರ್ಟ್ ಕೃಷಿ • ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ",
         "subtitle": "AI ಆಧಾರಿತ ಗುಲಾಬಿ ರೋಗ ಪತ್ತೆ ಮತ್ತು ಆರೋಗ್ಯ ಮೇಲ್ವಿಚಾರಣೆ",
         "explore": "ಪುಷ್ಪರಕ್ಷ ಅನ್ವೇಷಿಸಿ",
-
         "analysis_page": "🌸 ಹೂವಿನ ವಿಶ್ಲೇಷಣೆ",
         "history_page": "📋 ವಿಶ್ಲೇಷಣೆ ಇತಿಹಾಸ",
-
         "analysis_title": "🌿 ಹೂವಿನ ಆರೋಗ್ಯ ವಿಶ್ಲೇಷಣೆ",
         "analysis_description": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಸಹಾಯದಿಂದ ನಿಮ್ಮ ಗುಲಾಬಿಯ ಆರೋಗ್ಯವನ್ನು ತಿಳಿಯಿರಿ.",
-
         "voice_language": "🔊 ಧ್ವನಿ ವಿವರಣೆಯ ಭಾಷೆ",
         "choose_voice": "ನಿಮಗೆ ಬೇಕಾದ ಧ್ವನಿ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
-
         "image_source": "ಚಿತ್ರದ ಮೂಲವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
         "upload_option": "ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
         "camera_option": "ಕ್ಯಾಮೆರಾ ಬಳಸಿ",
-
         "upload_title": "📁 ಗುಲಾಬಿಯ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
         "upload_help": "ನಿಮ್ಮ ಗುಲಾಬಿಯ ಸ್ಪಷ್ಟವಾದ ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
         "upload_label": "ಹೂವಿನ ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
-
         "camera_title": "📷 ಗುಲಾಬಿಯ ಚಿತ್ರವನ್ನು ಸೆರೆಹಿಡಿಯಿರಿ",
         "camera_help": "ಕ್ಯಾಮೆರಾದಲ್ಲಿ ಗುಲಾಬಿಯನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಇರಿಸಿ.",
         "camera_label": "ಗುಲಾಬಿಯ ಚಿತ್ರ ತೆಗೆಯಿರಿ",
-
         "selected_photo": "ಆಯ್ಕೆಮಾಡಿದ ಚಿತ್ರ",
         "ready": "ವಿಶ್ಲೇಷಣೆಗೆ ಸಿದ್ಧವಾಗಿದೆ",
         "ready_description": "ನಿಮ್ಮ ಗುಲಾಬಿಯ ಚಿತ್ರವು ಆರೋಗ್ಯ ವಿಶ್ಲೇಷಣೆಗೆ ಸಿದ್ಧವಾಗಿದೆ.",
-
         "analysis_info": "ನಮ್ಮ AI ವ್ಯವಸ್ಥೆಯು ಹೂವಿನ ಆರೋಗ್ಯವನ್ನು ಪರಿಶೀಲಿಸಿ, ಹಾನಿಗೊಳಗಾದ ಪ್ರದೇಶವನ್ನು ಅಂದಾಜು ಮಾಡಿ, ಸಾಧ್ಯವಾದ ರೋಗಗಳು ಅಥವಾ ಕೀಟಗಳನ್ನು ಗುರುತಿಸುತ್ತದೆ.",
-
         "analyse_button": "🔍 ಹೂವನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
         "analysing": "🌿 ನಿಮ್ಮ ಗುಲಾಬಿಯನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ. ದಯವಿಟ್ಟು ಕಾಯಿರಿ...",
         "upload_first": "🌹 ಪ್ರಾರಂಭಿಸಲು ಗುಲಾಬಿಯ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಅಥವಾ ಸೆರೆಹಿಡಿಯಿರಿ.",
         "complete": "ನಿಮ್ಮ ಹೂವಿನ ವಿಶ್ಲೇಷಣೆ ಪೂರ್ಣಗೊಂಡಿದೆ!",
-
         "health_results": "🌸 AI ಆರೋಗ್ಯ ಫಲಿತಾಂಶಗಳು",
         "defect_detected": "🌿 ಹೂವಿನ ಸ್ಥಿತಿ: ಹಾನಿ ಪತ್ತೆಯಾಗಿದೆ",
         "healthy": "🌸 ಹೂವಿನ ಸ್ಥಿತಿ: ಆರೋಗ್ಯಕರವಾಗಿದೆ",
         "uncertain": "ಹೂವಿನ ಸ್ಥಿತಿ: ಖಚಿತವಾಗಿಲ್ಲ",
-
         "health_confidence": "ಆರೋಗ್ಯ ಮುನ್ಸೂಚನೆಯ ವಿಶ್ವಾಸಾರ್ಹತೆ",
         "defect_percentage": "ಅಂದಾಜು ಹಾನಿಯ ಶೇಕಡಾವಾರು",
         "unavailable": "ಲಭ್ಯವಿಲ್ಲ",
-
         "disease_title": "🔬 ರೋಗ / ಕೀಟ ವಿಶ್ಲೇಷಣೆ",
         "prediction": "ಸಂಭವನೀಯ ರೋಗದ ಮುನ್ಸೂಚನೆ",
         "disease_confidence": "ರೋಗ ಪತ್ತೆ ಮಾದರಿಯ ವಿಶ್ವಾಸಾರ್ಹತೆ",
         "uncertain_disease": "ರೋಗ ಅಥವಾ ಕೀಟದ ಮುನ್ಸೂಚನೆ ಖಚಿತವಾಗಿಲ್ಲ. ಚಿಕಿತ್ಸೆ ನಿರ್ಧರಿಸುವ ಮೊದಲು ಹೂವನ್ನು ಪರಿಶೀಲಿಸಿ.",
         "model_result": "ಮಾದರಿಯ ಫಲಿತಾಂಶ: ",
-
         "image_info": "🖼️ ಚಿತ್ರದ ಮಾಹಿತಿ",
         "image_height": "ಚಿತ್ರದ ಎತ್ತರ",
         "image_width": "ಚಿತ್ರದ ಅಗಲ",
         "channels": "ಬಣ್ಣದ ಚಾನಲ್‌ಗಳು",
-
         "processing_title": "🌿 ಹೂವಿನ ಚಿತ್ರ ಸಂಸ್ಕರಣೆ",
         "segmentation": "ವಿಭಜನಾ ವಿಧಾನ: ",
         "processing_success": "ಚಿತ್ರ ಸಂಸ್ಕರಣೆ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡಿದೆ.",
-
         "original_flower": "ಮೂಲ ಹೂವಿನ ಚಿತ್ರ",
         "uploaded_rose": "ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ ಗುಲಾಬಿ",
         "flower_mask": "ಹೂವಿನ ವಿಭಜನಾ ಮಾಸ್ಕ್",
         "selected_region": "ಆಯ್ಕೆಮಾಡಿದ ಹೂವಿನ ಪ್ರದೇಶ",
         "affected_mask": "ಹಾನಿಗೊಳಗಾದ ಪ್ರದೇಶದ ಮಾಸ್ಕ್",
         "brown_regions": "ಪತ್ತೆಯಾದ ಕಂದು ಬಣ್ಣದ ಪ್ರದೇಶಗಳು",
-
         "processing_failed": "ಹಾನಿಯ ಶೇಕಡಾವಾರು ಲೆಕ್ಕಾಚಾರಕ್ಕೆ ಸೂಕ್ತ ಪ್ರದೇಶ ಪತ್ತೆಯಾಗಿಲ್ಲ.",
-
         "defect_explanation": "ಹಾನಿಯ ಶೇಕಡಾವಾರು ಆಯ್ಕೆಮಾಡಿದ ಪ್ರದೇಶದಲ್ಲಿನ ಕಂದು ಬಣ್ಣದ ಪಿಕ್ಸೆಲ್‌ಗಳ ಆಧಾರದ ಮೇಲೆ ಮಾಡಿದ ಪ್ರಾಯೋಗಿಕ ಅಂದಾಜು ಮಾತ್ರ. ಇದು ದೃಢೀಕರಿಸಿದ ರೋಗದ ತೀವ್ರತೆಯ ಅಳತೆಯಲ್ಲ.",
-
         "voice_title": "🔊 ಹೂವಿನ ಆರೋಗ್ಯ ಧ್ವನಿ ಸಹಾಯಕ",
         "explanation": "📝 ವಿವರಣೆ",
         "listen": "🎧 ವಿವರಣೆಯನ್ನು ಆಲಿಸಿ",
         "voice_unavailable": "ಧ್ವನಿ ವಿವರಣೆ ಪ್ರಸ್ತುತ ಲಭ್ಯವಿಲ್ಲ.",
-
         "history_title": "📋 ವಿಶ್ಲೇಷಣೆ ಇತಿಹಾಸ",
         "history_description": "ಹಿಂದೆ ವಿಶ್ಲೇಷಿಸಿದ ಗುಲಾಬಿಯ ಚಿತ್ರಗಳು ಮತ್ತು ಅವುಗಳ AI ಆರೋಗ್ಯ ವರದಿಗಳು.",
         "total_images": "ವಿಶ್ಲೇಷಿಸಿದ ಒಟ್ಟು ಚಿತ್ರಗಳು",
         "history_empty": "🌸 ಇನ್ನೂ ಯಾವುದೇ ವಿಶ್ಲೇಷಣೆ ದಾಖಲೆಗಳಿಲ್ಲ. ನಿಮ್ಮ ಮೊದಲ ಗುಲಾಬಿಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ.",
-
         "defect": "ಹಾನಿ ಪತ್ತೆಯಾಗಿದೆ",
         "healthy_flower": "ಆರೋಗ್ಯಕರ ಹೂವು",
         "uncertain_result": "ಖಚಿತವಿಲ್ಲದ ಫಲಿತಾಂಶ",
-
         "clear_history": "🗑️ ವಿಶ್ಲೇಷಣೆ ಇತಿಹಾಸವನ್ನು ಅಳಿಸಿ",
         "history_cleared": "ವಿಶ್ಲೇಷಣೆ ಇತಿಹಾಸವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಳಿಸಲಾಗಿದೆ.",
-
         "footer_title": "ಬುದ್ಧಿವಂತ ಗುಲಾಬಿ ಆರೋಗ್ಯ ಮೇಲ್ವಿಚಾರಣಾ ವ್ಯವಸ್ಥೆ",
         "footer_subtitle": "ಸ್ಮಾರ್ಟ್ ಕೃಷಿ • ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ • ಚಿತ್ರ ಸಂಸ್ಕರಣೆ",
         "footer_tagline": "ಬುದ್ಧಿವಂತ ತಂತ್ರಜ್ಞಾನದ ಮೂಲಕ ಆರೋಗ್ಯಕರ ಗುಲಾಬಿಗಳ ಬೆಳವಣಿಗೆ.",
-
         "percentage_caption": "ಆಯ್ಕೆಮಾಡಿದ ಪ್ರದೇಶದಲ್ಲಿರುವ ಕಂದು ಬಣ್ಣದ ಪಿಕ್ಸೆಲ್‌ಗಳ ಶೇಕಡಾವಾರು.",
         "dimension_caption": "ಚಿತ್ರದ ಆಯಾಮಗಳು",
         "error": "ವಿಶ್ಲೇಷಣೆ ವಿಫಲವಾಗಿದೆ."
@@ -231,7 +183,62 @@ TRANSLATIONS = {
 
 
 # =========================================================
-# 3. SESSION STATE
+# 3. HELPER FUNCTIONS
+# =========================================================
+
+def safe_confidence(value):
+    """
+    Safely convert model confidence into a percentage.
+
+    Supports:
+    0.95  -> 95.0
+    95    -> 95.0
+    None  -> None
+    """
+
+    if value is None:
+        return None
+
+    try:
+        value = float(value)
+    except (TypeError, ValueError):
+        return None
+
+    if not np.isfinite(value):
+        return None
+
+    # Convert decimal confidence to percentage.
+    if 0 <= value <= 1:
+        value = value * 100
+
+    return round(max(0.0, min(value, 100.0)), 2)
+
+
+def display_confidence(value):
+    """Return a readable confidence string."""
+
+    if value is None:
+        return "Unavailable"
+
+    return f"{value:.2f}%"
+
+
+def safe_text(value, default="Not available"):
+    """Avoid displaying None as a prediction."""
+
+    if value is None:
+        return default
+
+    value = str(value).strip()
+
+    if not value:
+        return default
+
+    return value
+
+
+# =========================================================
+# 4. SESSION STATE
 # =========================================================
 
 if "history" not in st.session_state:
@@ -242,7 +249,7 @@ if "last_analysis" not in st.session_state:
 
 
 # =========================================================
-# 4. LANGUAGE SELECTOR - RADIO BUTTONS
+# 5. LANGUAGE SELECTOR - RADIO BUTTONS
 # =========================================================
 
 st.markdown("""
@@ -252,6 +259,7 @@ st.markdown("""
     flex-direction: row;
     gap: 18px;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .language-radio div[role="radiogroup"] label {
@@ -291,7 +299,7 @@ t = TRANSLATIONS[language_choice]
 
 
 # =========================================================
-# 5. CUSTOM CSS
+# 6. CUSTOM CSS
 # =========================================================
 
 st.markdown("""
@@ -409,7 +417,7 @@ footer {
 
 
 # =========================================================
-# 6. HERO HEADER
+# 7. HERO HEADER
 # =========================================================
 
 st.html(f"""
@@ -462,7 +470,7 @@ st.html(f"""
 
 
 # =========================================================
-# 7. FLOWER IMAGE ANALYSIS FUNCTION
+# 8. FLOWER IMAGE ANALYSIS FUNCTION
 # =========================================================
 
 def analyse_flower(image_bytes):
@@ -682,7 +690,7 @@ def analyse_flower(image_bytes):
 
 
 # =========================================================
-# 8. NAVIGATION
+# 9. NAVIGATION
 # =========================================================
 
 st.markdown(
@@ -717,7 +725,7 @@ st.write("")
 
 
 # =========================================================
-# 9. FLOWER ANALYSIS PAGE
+# 10. FLOWER ANALYSIS PAGE
 # =========================================================
 
 if page == t["analysis_page"]:
@@ -859,9 +867,7 @@ if page == t["analysis_page"]:
 
             try:
 
-                with st.spinner(
-                    t["analysing"]
-                ):
+                with st.spinner(t["analysing"]):
 
                     pil_image = Image.open(
                         BytesIO(image_bytes)
@@ -880,34 +886,37 @@ if page == t["analysis_page"]:
                         image_bytes
                     )
 
-                    condition = model_result.get(
-                        "health_prediction",
+                    # -------------------------------------------------
+                    # FIX: SAFE MODEL OUTPUT HANDLING
+                    # -------------------------------------------------
+
+                    condition = safe_text(
+                        model_result.get("health_prediction"),
                         "Uncertain"
                     )
 
-                    health_confidence = float(
-                        model_result.get(
-                            "health_confidence",
-                            0
-                        )
+                    health_confidence = safe_confidence(
+                        model_result.get("health_confidence")
                     )
 
-                    disease_prediction = model_result.get(
-                        "disease_prediction",
+                    disease_prediction = safe_text(
+                        model_result.get("disease_prediction"),
                         "Not available"
                     )
 
-                    disease_confidence = float(
-                        model_result.get(
-                            "disease_confidence",
-                            0
-                        )
+                    # This value may be None. Do not call float(None).
+                    disease_confidence = safe_confidence(
+                        model_result.get("disease_confidence")
                     )
 
-                    disease_result = model_result.get(
-                        "disease_result",
+                    disease_result = safe_text(
+                        model_result.get("disease_result"),
                         "Uncertain"
                     )
+
+                    # -------------------------------------------------
+                    # VOICE GENERATION
+                    # -------------------------------------------------
 
                     voice_message = None
                     voice_audio = None
@@ -976,7 +985,9 @@ if page == t["analysis_page"]:
                 st.error(t["error"])
                 st.exception(e)
 
-        # Display saved results
+        # -------------------------------------------------
+        # DISPLAY SAVED RESULTS
+        # -------------------------------------------------
 
         result = st.session_state.last_analysis
 
@@ -997,13 +1008,13 @@ if page == t["analysis_page"]:
 
             condition = result["condition"]
 
-            if condition == "Defect":
+            if condition.lower() == "defect":
 
                 st.error(
                     t["defect_detected"]
                 )
 
-            elif condition == "Healthy":
+            elif condition.lower() == "healthy":
 
                 st.success(
                     t["healthy"]
@@ -1021,7 +1032,9 @@ if page == t["analysis_page"]:
 
                 st.metric(
                     t["health_confidence"],
-                    f"{result['health_confidence']:.2f}%"
+                    display_confidence(
+                        result["health_confidence"]
+                    )
                 )
 
             with col2:
@@ -1053,9 +1066,11 @@ if page == t["analysis_page"]:
                     t["percentage_caption"]
                 )
 
-            # Disease analysis
+            # -------------------------------------------------
+            # DISEASE ANALYSIS
+            # -------------------------------------------------
 
-            if condition == "Defect":
+            if condition.lower() == "defect":
 
                 st.divider()
 
@@ -1072,17 +1087,19 @@ if page == t["analysis_page"]:
                     )
 
                     st.subheader(
-                        str(result["disease_prediction"])
+                        result["disease_prediction"]
                     )
 
                 with disease_col2:
 
                     st.metric(
                         t["disease_confidence"],
-                        f"{result['disease_confidence']:.2f}%"
+                        display_confidence(
+                            result["disease_confidence"]
+                        )
                     )
 
-                if result["disease_result"] == "Uncertain":
+                if result["disease_result"].lower() == "uncertain":
 
                     st.warning(
                         t["uncertain_disease"]
@@ -1092,10 +1109,12 @@ if page == t["analysis_page"]:
 
                     st.info(
                         t["model_result"]
-                        + str(result["disease_result"])
+                        + result["disease_result"]
                     )
 
-            # Image information
+            # -------------------------------------------------
+            # IMAGE INFORMATION
+            # -------------------------------------------------
 
             st.divider()
 
@@ -1122,7 +1141,9 @@ if page == t["analysis_page"]:
                 dimensions[2]
             )
 
-            # Image processing
+            # -------------------------------------------------
+            # IMAGE PROCESSING
+            # -------------------------------------------------
 
             st.divider()
 
@@ -1191,7 +1212,9 @@ if page == t["analysis_page"]:
                 t["defect_explanation"]
             )
 
-            # Voice assistant
+            # -------------------------------------------------
+            # VOICE ASSISTANT
+            # -------------------------------------------------
 
             st.divider()
 
@@ -1234,7 +1257,7 @@ if page == t["analysis_page"]:
 
 
 # =========================================================
-# 10. ANALYSIS HISTORY
+# 11. ANALYSIS HISTORY
 # =========================================================
 
 elif page == t["history_page"]:
@@ -1290,13 +1313,13 @@ elif page == t["history_page"]:
 
                 with result_col:
 
-                    if item["condition"] == "Defect":
+                    if item["condition"].lower() == "defect":
 
                         st.error(
                             t["defect"]
                         )
 
-                    elif item["condition"] == "Healthy":
+                    elif item["condition"].lower() == "healthy":
 
                         st.success(
                             t["healthy_flower"]
@@ -1310,7 +1333,9 @@ elif page == t["history_page"]:
 
                     st.metric(
                         t["health_confidence"],
-                        f"{item['health_confidence']:.2f}%"
+                        display_confidence(
+                            item["health_confidence"]
+                        )
                     )
 
                     if item["percentage"] is not None:
@@ -1333,7 +1358,7 @@ elif page == t["history_page"]:
                         f"{item['dimensions'][0]} pixels**"
                     )
 
-                    if item["condition"] == "Defect":
+                    if item["condition"].lower() == "defect":
 
                         st.write(
                             f"**{t['prediction']}: "
@@ -1342,7 +1367,7 @@ elif page == t["history_page"]:
 
                         st.write(
                             f"**{t['disease_confidence']}: "
-                            f"{item['disease_confidence']:.2f}%**"
+                            f"{display_confidence(item['disease_confidence'])}**"
                         )
 
         st.write("")
@@ -1363,7 +1388,7 @@ elif page == t["history_page"]:
 
 
 # =========================================================
-# 11. FOOTER
+# 12. FOOTER
 # =========================================================
 
 st.html(f"""
