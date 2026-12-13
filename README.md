@@ -14,7 +14,7 @@ The project aims to make plant health monitoring more accessible through artific
 ## 2. Key Features
 
 - **Plant Health Detection:** Classifies plant images as Healthy or Defect.
-- **Disease and Pest Detection:** Identifies possible Botrytis or Thrips conditions when a defect is detected.
+- **Disease and Pest Detection:** Identifies possible specific disease when a defect is detected.
 - **Confidence Scores:** Displays the model's prediction confidence.
 - **Plant Care Guidance:** Provides recommendations based on the prediction.
 - **Voice Assistant Integration:** Generates a natural-language message for voice output.
