@@ -32,14 +32,11 @@ The project uses two separate MobileNetV3 Small deep learning models.
 - Classes:
   - Healthy
   - Defect
-- Purpose: Determines whether the input rose image appears healthy or shows a defect.
+- Purpose: Determines whether the input plant/flower image appears healthy or shows a defect.
 
 ### Model 2 – Disease and Pest Detection
 
 - Architecture: MobileNetV3 Small
-- Classes:
-  - Botrytis
-  - Thrips
 - Purpose: Identifies a possible disease or pest condition in images classified as defective by Model 1.
 - Execution: Runs only when Model 1 detects a defect.
 
